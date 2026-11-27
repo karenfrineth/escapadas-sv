@@ -1,0 +1,5 @@
+- **coatepeque** — European Union, Copernicus Sentinel-2 imagery. [LakeCoatepequeElSalvador (cropped).jpg](https://commons.wikimedia.org/wiki/File:LakeCoatepequeElSalvador_%28cropped%29.jpg). [Attribution](https://commons.wikimedia.org). Imagen redimensionada.
+- **suchitoto** — SWENOWENSON. [Suchitoto.jpg](https://commons.wikimedia.org/wiki/File:Suchitoto.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Imagen redimensionada.
+- **tazumal** — Mariordo (Mario Roberto Durán Ortiz). [ES Tazumal 06 2011 2236.jpg](https://commons.wikimedia.org/wiki/File:ES_Tazumal_06_2011_2236.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Imagen redimensionada.
+- joya: Mariordo (Mario Roberto Duran Ortiz). [ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG](https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG). CC BY-SA 3.0. Imagen redimensionada.
+- apaneca: Metztli. [El_Salvador_1904.JPG](https://commons.wikimedia.org/wiki/File:El_Salvador_1904.JPG). CC BY-SA 3.0. Imagen redimensionada.
